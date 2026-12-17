@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:31:47Z",
+  "updatedAt": "2026-12-17T19:16:56Z",
   "sourceCount": 10,
   "freshEvidence": 0,
   "diagnostics": [
-    "英雄联盟赛事: fetch RuntimeError: weibo_all_routes_failed[mobile:empty | desktop:non_json:200:text/html | reader:reader:weibo.com/u/5756404150:empty;reader:m.weibo.cn/u/5756404150:empty]",
+    "英雄联盟赛事: fetch RuntimeError: weibo_all_routes_failed[mobile:empty | desktop:non_json:200:text/html | reader:reader:weibo.com/u/5756404150:empty;reader:m.weibo.cn/u/5756404150:ReadTimeout]",
     "LCK: browser_stage=LCK: browser_posts=0 cached_media=0",
     "LCK: adapter=MATCH_TARGET_LINEUP ocr_budget posts=6/20 images_per_post<=2 timeout=10s basis=LOW_CONFIDENCE,LOW_CONFIDENCE,LOW_CONFIDENCE",
     "LCK: trace ocr adapter=MATCH_TARGET_LINEUP lang=eng+kor psm=11 size=1080x1350->1080x1350 words=23 text='a 2026 LEK AWARDS 내 개 —— 이 A hi aie 우리 WON, THE PLAY Keri 에 = = = 2026 Lick AWARDS'",
