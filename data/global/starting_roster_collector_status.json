@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:20:30Z",
+  "updatedAt": "2026-12-17T14:31:47Z",
   "sourceCount": 10,
   "freshEvidence": 0,
   "diagnostics": [
@@ -17,7 +17,7 @@
     "LCK: trace ocr adapter=MATCH_TARGET_LINEUP lang=eng+kor psm=11 size=1080x1350->1080x1350 words=23 text='a 2026 LEK AWARDS 내 개 —— 이 A hi aie 우리 WON, THE PLAY Keri 에 = = = 2026 Lick AWARDS'",
     "LCK: transport=x_syndication:posts=6",
     "LEC: browser_stage=LEC: browser_posts=0 cached_media=0",
-    "LEC: X_SYNDICATION RuntimeError: x_all_routes_failed[syndication:429:1.5s | syndication:429:3.0s | syndication:429:4.5s | x_reader_failed:x.com:empty,twitter.com:HTTPError]",
+    "LEC: X_SYNDICATION RuntimeError: x_all_routes_failed[syndication:429:1.5s | syndication:429:3.0s | syndication:429:4.5s | x_reader_failed:x.com:empty,twitter.com:empty]",
     "LCS: browser_stage=LCS: browser_posts=0 cached_media=0",
     "LCS: X_SYNDICATION RuntimeError: x_all_routes_failed[syndication:429:1.5s | syndication:429:3.0s | syndication:429:4.5s | x_reader_failed:x.com:empty,twitter.com:empty]",
     "LCP: browser_stage=LCP: browser_posts=0 cached_media=0",
